@@ -1,0 +1,6 @@
+# Python 3.11 pinned for compatibility with this TensorFlow CPU build.
+fastapi==0.115.12
+uvicorn[standard]==0.34.2
+pydantic==2.11.5
+numpy==1.26.4
+tensorflow-cpu==2.16.2
