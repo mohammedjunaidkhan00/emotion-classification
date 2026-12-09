@@ -39,6 +39,28 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 
+/* Centered Two-Line Hero Statement Above Workspace */
+.hero-statement {
+  text-align: center;
+  margin-top: 0.25rem;
+  margin-bottom: 2rem;
+  animation: fadeSlideUp 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.hero-title {
+  font-size: clamp(2.1rem, 4.4vw, 3.25rem);
+  font-weight: 700;
+  line-height: 1.12;
+  letter-spacing: -0.035em;
+  color: var(--text-primary);
+}
+
+.hero-highlight {
+  color: #93c5fd;
+  transition: color 0.5s ease;
+}
+
+
 /* Ambient Dynamic Aura */
 .ambient-glow {
   position: fixed;
