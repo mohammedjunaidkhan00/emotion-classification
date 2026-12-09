@@ -145,10 +145,3 @@ def predict_emotion(input_text: TextInput):
         confidence=confidence,
         all_probability=all_probability
     )
-
-
-
-
-
-
-    
